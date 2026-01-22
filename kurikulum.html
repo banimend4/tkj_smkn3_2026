@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kurikulum - Teknik Komputer dan Jaringan</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: #fdf6e3; /* Warna krem yang lebih elegan */
+        color: #333;
+      }
+
+      /* Navbar Elegan Custom */
+      .navbar {
+        background: rgba(15, 23, 42, 0.95) !important; /* Deep Navy */
+        backdrop-filter: blur(10px);
+        padding: 15px 0;
+        border-bottom: 2px solid #38bdf8;
+      }
+      .navbar-brand span {
+        font-weight: 700;
+        font-size: 1.1rem;
+        letter-spacing: 0.5px;
+      }
+      .nav-link {
+        font-weight: 500;
+        margin: 0 5px;
+        transition: 0.3s;
+      }
+      .nav-link:hover {
+        color: #38bdf8 !important;
+      }
+
+      /* Hero Section */
+      .hero-section {
+        background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url("https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070");
+        background-size: cover;
+        background-position: center;
+        color: white;
+        padding: 120px 0;
+        margin-bottom: 50px;
+      }
+
+      /* Curriculum Cards */
+      .card-kurikulum {
+        border: none;
+        border-radius: 20px;
+        background: #fff;
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+      }
+      .card-kurikulum:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+      }
+      .class-badge {
+        background: #0f172a;
+        color: #38bdf8;
+        padding: 5px 15px;
+        border-radius: 50px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        display: inline-block;
+        margin-bottom: 15px;
+      }
+      .list-materi li {
+        padding: 8px 0;
+        border-bottom: 1px dashed #eee;
+        font-size: 0.95rem;
+        display: flex;
+        align-items: center;
+      }
+      .list-materi li i {
+        color: #38bdf8;
+        margin-right: 10px;
+      }
+
+      footer {
+        background-color: #0f172a;
+        color: #94a3b8;
+        padding: 40px 0;
+        margin-top: 80px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img src="image/tkj.png" alt="Logo" width="40" height="40" class="me-2" onerror="this.src='https://cdn-icons-png.flaticon.com/512/606/606679.png'" />
+          <span>TKJ SMKN 3</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">About</a>
+              <ul class="dropdown-menu shadow border-0">
+                <li><a class="dropdown-item" href="#">Visi Misi</a></li>
+                <li><a class="dropdown-item" href="#">Fasilitas</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="#">Komitmen</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link active" href="kurikulum.html">Kurikulum</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item ms-lg-3"><a class="btn btn-info btn-sm px-4 text-white fw-bold rounded-pill" href="login.html">Login</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero-section text-center">
+      <div class="container">
+        <h1 class="display-3 fw-bold">KURIKULUM BERBASIS INDUSTRI</h1>
+        <p class="lead opacity-75">Mempersiapkan tenaga ahli IT yang kompeten, kreatif, dan siap kerja.</p>
+      </div>
+    </header>
+
+    <section class="container mb-5">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="card card-kurikulum h-100 p-4">
+            <span class="class-badge">KELAS X - DASAR</span>
+            <h4 class="fw-bold mb-4">Dasar Bidang Keahlian</h4>
+            <ul class="list-unstyled list-materi">
+              <li><i class="bi bi-cpu"></i> Sistem Komputer</li>
+              <li><i class="bi bi-diagram-3"></i> Komputer & Jaringan Dasar</li>
+              <li><i class="bi bi-code-slash"></i> Pemrograman Dasar</li>
+              <li><i class="bi bi-palette"></i> Dasar Desain Grafis</li>
+              <li><i class="bi bi-shield-check"></i> K3LH (Kesehatan & Keselamatan Kerja)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card card-kurikulum h-100 p-4 border-info" style="border-top: 5px solid #38bdf8 !important">
+            <span class="class-badge">KELAS XI - MENENGAH</span>
+            <h4 class="fw-bold mb-4">Kompetensi Inti 1</h4>
+            <ul class="list-unstyled list-materi">
+              <li><i class="bi bi-router"></i> Teknologi Jaringan Kabel & Nirkabel</li>
+              <li><i class="bi bi-server"></i> Administrasi Sistem Jaringan (Linux/Win)</li>
+              <li><i class="bi bi-pci-card"></i> Administrasi Infrastruktur Jaringan</li>
+              <li><i class="bi bi-telephone-inbound"></i> Teknologi Layanan Jaringan (VoIP)</li>
+              <li><i class="bi bi-lightbulb"></i> Produk Kreatif & Kewirausahaan</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card card-kurikulum h-100 p-4">
+            <span class="class-badge">KELAS XII - LANJUTAN</span>
+            <h4 class="fw-bold mb-4">Kompetensi Inti 2</h4>
+            <ul class="list-unstyled list-materi">
+              <li><i class="bi bi-incognito"></i> Keamanan Jaringan (Cyber Security)</li>
+              <li><i class="bi bi-tools"></i> Troubleshooting Jaringan</li>
+              <li><i class="bi bi-cloud-arrow-up"></i> Administrasi Sistem Jaringan Lanjut</li>
+              <li><i class="bi bi-rocket-takeoff"></i> Produk Kreatif (Proyek Akhir)</li>
+              <li><i class="bi bi-briefcase"></i> Praktik Kerja Lapangan (PKL)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="text-center">
+      <div class="container">
+        <img src="image/tkj.png" alt="Logo" width="50" class="mb-3" onerror="this.alt='Logo TKJ'" />
+        <h5 class="text-white">Teknik Komputer dan Jaringan</h5>
+        <p class="mb-4">SMK Negeri 3 Gunungsitoli</p>
+        <div class="bg-secondary mx-auto mb-4" style="height: 1px; width: 100px; opacity: 0.3"></div>
+        <p class="mb-0 small text-uppercase">&copy; 2026 Kurikulum TKJ. All Rights Reserved.</p>
+        <small class="opacity-50">Jl. Laowo Desa Dahana Kecamatan Gunungsitoli</small>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
